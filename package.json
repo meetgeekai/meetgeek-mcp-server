@@ -2,6 +2,7 @@
   "type": "module",
   "name": "mcp-meetgeek",
   "version": "0.1.0",
+  "license": "MIT",
   "description": "MCP server over MeetGeek API",
   "main": "src/server.ts",
   "scripts": {

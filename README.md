@@ -204,4 +204,4 @@ For issues related to:
 
 ## License
 
-This project is provided as-is for integration with MeetGeek's API through the Model Context Protocol.
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
