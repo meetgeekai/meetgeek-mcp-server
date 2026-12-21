@@ -5,7 +5,7 @@
 This open source MCP implementation lets AI tools such as Claude or Cursor access your MeetGeek meetings. Get meeting transcripts, insights, and analytics through a simple interface.<br><br>
 Check the docs below or refer to our [user guide](https://support.meetgeek.ai/en/articles/11939580-mcp-server). 
 <br>
-If you're looking for the MeetGeek public MCP implementation please check [this guide](https://support.meetgeek.ai/en/articles/13491658-public-mcp-cloud-guide) instead
+Most people should use the hosted MeetGeek MCP at https://mcp.meetgeek.ai/mcp: no install and no API key. Add it to [Claude](https://claude.ai/directory/meetgeek-cloud) or [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_69734448e32081918d2dc65d46db7706), or follow the [setup guide](https://support.meetgeek.ai/en/articles/13491658-public-mcp-cloud-guide). This repository is the self-hosted version for developers.
 
 [![MCP Setup](https://img.youtube.com/vi/gNPReZdIWts/maxresdefault.jpg)](https://youtu.be/gNPReZdIWts?si=ZZt9d1_lDICqB-ax).
 
